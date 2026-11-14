@@ -90,7 +90,11 @@ public class PlayerMovement : MonoBehaviour
     }
     public void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.CompareTag("Enemy"))
+        if (collision.gameObject.CompareTag("Wall"))
+        {
+            transform.position = new Vector3(transform.position.x, transform.position.y, transform.position.z);
+        }
+            if (collision.gameObject.CompareTag("Enemy"))
         {
             PlayerHealth -= 1;
             Debug.Log(PlayerHealth);

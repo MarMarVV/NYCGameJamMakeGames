@@ -15,6 +15,7 @@ TagManager:
   - TapeRoll
   - FireHydrantt
   - Bike
+  - Wall
   layers:
   - Default
   - TransparentFX
