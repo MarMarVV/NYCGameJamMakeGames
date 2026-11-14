@@ -11,6 +11,7 @@ TagManager:
   - Pothole
   - Trashcan
   - PizzaBox
+  - SpeedBump
   layers:
   - Default
   - TransparentFX
