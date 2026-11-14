@@ -12,7 +12,7 @@ public class PlayerMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        transform.position = new Vector3(transform.position.x + 0.001f, transform.position.y, transform.position.z);
+        transform.position = new Vector3(transform.position.x + 0.01f, transform.position.y, transform.position.z);
 
         if (Keyboard.current.wKey.isPressed)
         {
