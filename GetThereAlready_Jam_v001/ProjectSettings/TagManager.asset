@@ -8,6 +8,9 @@ TagManager:
   - TeleportSpot
   - Enemy
   - Puddle
+  - Pothole
+  - Trashcan
+  - PizzaBox
   layers:
   - Default
   - TransparentFX

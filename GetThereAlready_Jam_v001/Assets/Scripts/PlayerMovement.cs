@@ -72,9 +72,24 @@ public class PlayerMovement : MonoBehaviour
             PlayerHealth -= 1;
             Debug.Log(PlayerHealth);
         }
+        if (collision.gameObject.CompareTag("Trashcan"))
+        {
+            PlayerHealth -= 1;
+            Debug.Log(PlayerHealth);
+        }
         if (collision.gameObject.CompareTag("Puddle"))
         {
             Spd += 1;
+            Debug.Log(Spd);
+        }
+        if (collision.gameObject.CompareTag("PizzaBox"))
+        {
+            Spd -= 1;
+            Debug.Log(Spd);
+        }
+        if (collision.gameObject.CompareTag("Pothole"))
+        {
+            Spd -= 1;
             Debug.Log(Spd);
         }
     }
