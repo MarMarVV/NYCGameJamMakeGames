@@ -29,6 +29,17 @@ public class PlayerMovement : MonoBehaviour
         if (Keyboard.current.dKey.isPressed)
         {
             transform.position = new Vector3(transform.position.x + 0.01f, transform.position.y, transform.position.z);
-        }   
+        }
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (Keyboard.current.spaceKey.isPressed)
+        {
+            if (collision.CompareTag("TurningPoint"))
+            {
+                transform.rotation = Quaternion.Euler(0, 0, 90);
+            }
+        }
     }
 }
