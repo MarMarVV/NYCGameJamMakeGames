@@ -14,6 +14,11 @@ public class PlayerMovement : MonoBehaviour
     public BoxCollider2D boxCollision;
     public GameObject Maze;
     public GameObject TeleportSpot;
+
+    public GameObject Heart1;
+    public GameObject Heart2;
+    public GameObject Heart3;
+
     public MenuScript Menu;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -24,7 +29,8 @@ public class PlayerMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(Menu.StartedGame == true)
+        transform.rotation = Quaternion.Euler(0, 0, 0);
+        if (Menu.StartedGame == true)
         {
             //Need To redfined movement
             transform.position = new Vector3(transform.position.x + 0.01f*Spd, transform.position.y, transform.position.z);
@@ -46,8 +52,25 @@ public class PlayerMovement : MonoBehaviour
                 transform.position = new Vector3(transform.position.x + 0.01f*Spd, transform.position.y, transform.position.z);
             }
         }
-        
-        if(PlayerHealth == 0)
+        if(PlayerHealth == 1)
+        {
+            Heart1.SetActive(true);
+            Heart2.SetActive(false);
+            Heart3.SetActive(false);
+        }
+        if (PlayerHealth == 2)
+        {
+            Heart1.SetActive(true);
+            Heart2.SetActive(true);
+            Heart3.SetActive(false);
+        }
+        if (PlayerHealth == 3)
+        {
+            Heart1.SetActive(true);
+            Heart2.SetActive(true);
+            Heart3.SetActive(true);
+        }
+        if (PlayerHealth == 0)
         {
           SceneManager.LoadScene("GameOver");
         }

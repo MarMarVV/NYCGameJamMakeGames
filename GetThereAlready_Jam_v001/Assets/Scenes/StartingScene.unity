@@ -2789,6 +2789,9 @@ MonoBehaviour:
   boxCollision: {fileID: 0}
   Maze: {fileID: 1477623397}
   TeleportSpot: {fileID: 1044404781}
+  Heart1: {fileID: 2119883422}
+  Heart2: {fileID: 1730133473}
+  Heart3: {fileID: 1133410318}
   Menu: {fileID: 1874314744}
 --- !u!61 &1576545548
 BoxCollider2D:
@@ -4570,7 +4573,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8992769177538787719, guid: ee3242b26c860ce42a90fb28a917f567, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 12.23
+      value: 0.3
       objectReference: {fileID: 0}
     - target: {fileID: 8992769177538787719, guid: ee3242b26c860ce42a90fb28a917f567, type: 3}
       propertyPath: m_LocalPosition.y
