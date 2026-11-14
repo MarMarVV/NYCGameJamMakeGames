@@ -20,5 +20,10 @@ public class MenuScript : MonoBehaviour
             StartedGame = true;
             MenuCanvas.SetActive(false);
         }
+        if (Keyboard.current.escapeKey.isPressed)
+        {
+            StartedGame = false;
+            MenuCanvas.SetActive(true);
+        }
     }
 }

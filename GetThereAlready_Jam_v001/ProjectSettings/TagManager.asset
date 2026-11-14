@@ -6,6 +6,7 @@ TagManager:
   tags:
   - TurningPoint
   - TeleportSpot
+  - Enemy
   layers:
   - Default
   - TransparentFX

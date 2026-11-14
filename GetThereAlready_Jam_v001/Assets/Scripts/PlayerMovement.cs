@@ -1,15 +1,13 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using System.Collections;
+using UnityEngine.SceneManagement;
 
 public class PlayerMovement : MonoBehaviour
 {
     public BoxCollider2D boxCollision;
-
     public GameObject Maze;
-
     public GameObject TeleportSpot;
-
     public MenuScript Menu;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -55,6 +53,13 @@ public class PlayerMovement : MonoBehaviour
                 transform.position = TeleportSpot.transform.position;
                 Maze.transform.rotation = Quaternion.Euler(0, 0, 90);
             }
+        }
+    }
+    public void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Enemy"))
+        {
+            SceneManager.LoadScene("GameOver");
         }
     }
 }
