@@ -194,7 +194,7 @@ GameObject:
   - component: {fileID: 174986701}
   - component: {fileID: 174986700}
   m_Layer: 0
-  m_Name: Platform (6)
+  m_Name: HorizontalPlatform6L
   m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -526,7 +526,7 @@ GameObject:
   - component: {fileID: 203804814}
   - component: {fileID: 203804813}
   m_Layer: 0
-  m_Name: Platform (3)
+  m_Name: HorizontalPlatform2L
   m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1539,7 +1539,7 @@ GameObject:
   - component: {fileID: 524392361}
   - component: {fileID: 524392360}
   m_Layer: 0
-  m_Name: Platform (1)
+  m_Name: HorizontalPlatform3L
   m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2104,7 +2104,7 @@ GameObject:
   - component: {fileID: 968892954}
   - component: {fileID: 968892955}
   m_Layer: 0
-  m_Name: Platform
+  m_Name: HorizontalPlatform4L
   m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2566,7 +2566,7 @@ GameObject:
   - component: {fileID: 1139828883}
   - component: {fileID: 1139828882}
   m_Layer: 0
-  m_Name: Platform (12)
+  m_Name: HorizontalPlatform1L
   m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2581,7 +2581,7 @@ Transform:
   m_GameObject: {fileID: 1139828880}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -37.2493, y: 29.999998, z: 0}
+  m_LocalPosition: {x: -37.2493, y: 30, z: 0}
   m_LocalScale: {x: -76.43207, y: 1.4, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3195,18 +3195,18 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 968892953}
-  - {fileID: 524392363}
-  - {fileID: 1202307717}
+  - {fileID: 1139828881}
   - {fileID: 203804812}
-  - {fileID: 366873071}
+  - {fileID: 524392363}
+  - {fileID: 968892953}
+  - {fileID: 2131019245}
   - {fileID: 174986699}
   - {fileID: 1700865103}
-  - {fileID: 2131019245}
+  - {fileID: 1202307717}
+  - {fileID: 366873071}
   - {fileID: 2081717850}
   - {fileID: 602873116}
   - {fileID: 886987946}
-  - {fileID: 1139828881}
   - {fileID: 188176712}
   - {fileID: 1980043162}
   - {fileID: 2137571883}
@@ -3528,8 +3528,8 @@ Transform:
   m_GameObject: {fileID: 1698188872}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 38.86, y: 0.031999, z: 0}
-  m_LocalScale: {x: 212.5, y: 135.15814, z: 1}
+  m_LocalPosition: {x: 38.86, y: 0.032, z: 0}
+  m_LocalScale: {x: 310.165, y: 197.27682, z: 1.4596}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -3547,7 +3547,7 @@ GameObject:
   - component: {fileID: 1700865105}
   - component: {fileID: 1700865104}
   m_Layer: 0
-  m_Name: Platform (10)
+  m_Name: HorizontalPlatform7L
   m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4808,7 +4808,7 @@ GameObject:
   - component: {fileID: 2131019247}
   - component: {fileID: 2131019246}
   m_Layer: 0
-  m_Name: Platform (7)
+  m_Name: HorizontalPlatform5L
   m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
