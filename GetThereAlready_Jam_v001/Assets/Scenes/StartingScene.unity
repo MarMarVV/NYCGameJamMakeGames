@@ -833,7 +833,7 @@ Transform:
   m_GameObject: {fileID: 329881832}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 36.58, y: -1, z: 0}
+  m_LocalPosition: {x: 38.3, y: -1, z: 0}
   m_LocalScale: {x: 5.45, y: 5.1083, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1510,10 +1510,6 @@ PrefabInstance:
     - target: {fileID: 2048495935752802681, guid: 23fe43abfc39e7d4ea63f0af3f455478, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2959269177552981372, guid: 23fe43abfc39e7d4ea63f0af3f455478, type: 3}
-      propertyPath: m_SortingOrder
-      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7304371343124310886, guid: 23fe43abfc39e7d4ea63f0af3f455478, type: 3}
       propertyPath: m_Name
@@ -3374,7 +3370,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 10, y: 6}
   m_EdgeRadius: 0
 --- !u!50 &1576545549
 Rigidbody2D:
@@ -3745,10 +3741,6 @@ PrefabInstance:
     - target: {fileID: 2048495935752802681, guid: 23fe43abfc39e7d4ea63f0af3f455478, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2959269177552981372, guid: 23fe43abfc39e7d4ea63f0af3f455478, type: 3}
-      propertyPath: m_SortingOrder
-      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7304371343124310886, guid: 23fe43abfc39e7d4ea63f0af3f455478, type: 3}
       propertyPath: m_Name
@@ -5234,10 +5226,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2959269177552981372, guid: 23fe43abfc39e7d4ea63f0af3f455478, type: 3}
-      propertyPath: m_SortingOrder
-      value: 2
-      objectReference: {fileID: 0}
     - target: {fileID: 7304371343124310886, guid: 23fe43abfc39e7d4ea63f0af3f455478, type: 3}
       propertyPath: m_Name
       value: Trashcan
@@ -5351,10 +5339,6 @@ PrefabInstance:
     - target: {fileID: 6064059788413383280, guid: 06be0cf53d09346429c67a7077c69566, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6963200602415800724, guid: 06be0cf53d09346429c67a7077c69566, type: 3}
-      propertyPath: m_SortingOrder
-      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8945742414304369730, guid: 06be0cf53d09346429c67a7077c69566, type: 3}
       propertyPath: m_Name
@@ -5474,14 +5458,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: TapeRoll
       objectReference: {fileID: 0}
-    - target: {fileID: 4125396761596415256, guid: efd71d188824b3348a70e7c5799af302, type: 3}
-      propertyPath: m_TagString
-      value: TapeRoll
-      objectReference: {fileID: 0}
-    - target: {fileID: 8831156450906663108, guid: efd71d188824b3348a70e7c5799af302, type: 3}
-      propertyPath: m_SortingOrder
-      value: 2
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5498,14 +5474,6 @@ PrefabInstance:
     - target: {fileID: 1538012731634350657, guid: 05195802cf83f3640a92653d24ed8d08, type: 3}
       propertyPath: m_Name
       value: SpeedBump
-      objectReference: {fileID: 0}
-    - target: {fileID: 1538012731634350657, guid: 05195802cf83f3640a92653d24ed8d08, type: 3}
-      propertyPath: m_TagString
-      value: SpeedBump
-      objectReference: {fileID: 0}
-    - target: {fileID: 3698326160118659541, guid: 05195802cf83f3640a92653d24ed8d08, type: 3}
-      propertyPath: m_SortingOrder
-      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4224518476027249113, guid: 05195802cf83f3640a92653d24ed8d08, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5560,10 +5528,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 307464560917080582, guid: ee3242b26c860ce42a90fb28a917f567, type: 3}
-      propertyPath: m_SortingOrder
-      value: 2
-      objectReference: {fileID: 0}
     - target: {fileID: 3436175922254230119, guid: ee3242b26c860ce42a90fb28a917f567, type: 3}
       propertyPath: m_Name
       value: Enemy

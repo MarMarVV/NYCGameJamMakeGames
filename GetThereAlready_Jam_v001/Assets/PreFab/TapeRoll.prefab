@@ -12,9 +12,10 @@ GameObject:
   - component: {fileID: 8831156450906663108}
   - component: {fileID: 7633747715603403310}
   - component: {fileID: 1435835826741227874}
+  - component: {fileID: 2093023753457851186}
   m_Layer: 0
   m_Name: TapeRoll
-  m_TagString: Untagged
+  m_TagString: TapeRoll
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -81,7 +82,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3506796010499809244, guid: a3f64b01c99ea0143b640fdcf9feefe8, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -166,3 +167,15 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &2093023753457851186
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4125396761596415256}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8b2064fb56c1af47a7340f97270ca53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObstBehavior

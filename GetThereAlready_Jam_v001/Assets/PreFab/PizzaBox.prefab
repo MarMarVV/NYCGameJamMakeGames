@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6963200602415800724}
   - component: {fileID: 5511092393059049752}
   - component: {fileID: 7954732089360000489}
+  - component: {fileID: 3387838035016954731}
   m_Layer: 0
   m_Name: PizzaBox
   m_TagString: PizzaBox
@@ -81,7 +82,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -6815437586108985893, guid: 3d968c3f1262aa2458192b279641d605, type: 3}
   m_Color: {r: 0.8616352, g: 0.73420346, b: 0.57171386, a: 1}
@@ -166,3 +167,15 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &3387838035016954731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8945742414304369730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8b2064fb56c1af47a7340f97270ca53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObstBehavior

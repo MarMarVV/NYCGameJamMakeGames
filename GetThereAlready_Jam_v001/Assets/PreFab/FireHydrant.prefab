@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1266047921451799805}
   - component: {fileID: 7804830569726480913}
   - component: {fileID: 3933997644849893969}
+  - component: {fileID: 4761421000687155275}
   m_Layer: 0
   m_Name: FireHydrant
   m_TagString: FireHydrantt
@@ -166,3 +167,15 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &4761421000687155275
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6874387775020345965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8b2064fb56c1af47a7340f97270ca53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObstBehavior

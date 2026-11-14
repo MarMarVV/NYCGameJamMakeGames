@@ -37,7 +37,7 @@ public class PlayerMovement : MonoBehaviour
 
             if (Keyboard.current.wKey.isPressed)
             {
-                transform.position = new Vector3(transform.position.x, transform.position.y + 0.01f*Spd, transform.position.z);
+                transform.position = new Vector3(transform.position.x, transform.position.y + 0.02f*Spd, transform.position.z);
             }
             if (Keyboard.current.sKey.isPressed)
             {

@@ -12,9 +12,10 @@ GameObject:
   - component: {fileID: 3698326160118659541}
   - component: {fileID: 8358470399097627685}
   - component: {fileID: 5795024601092603234}
+  - component: {fileID: 3453667354703479760}
   m_Layer: 0
   m_Name: SpeedBump
-  m_TagString: Untagged
+  m_TagString: SpeedBump
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -81,7 +82,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2596552556267567030, guid: 87066b6a262568a448603bc1c845adb4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -166,3 +167,15 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 16.550001, y: 4.5403914}
   m_EdgeRadius: 0
+--- !u!114 &3453667354703479760
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1538012731634350657}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8b2064fb56c1af47a7340f97270ca53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObstBehavior
