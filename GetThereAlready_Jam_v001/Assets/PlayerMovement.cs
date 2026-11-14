@@ -5,6 +5,10 @@ using System.Collections;
 public class PlayerMovement : MonoBehaviour
 {
     public BoxCollider2D boxCollision;
+
+    public GameObject Maze;
+
+    public GameObject TeleportSpot;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -14,6 +18,7 @@ public class PlayerMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        //Need To redfined movement
         transform.position = new Vector3(transform.position.x + 0.01f, transform.position.y, transform.position.z);
 
         if (Keyboard.current.wKey.isPressed)
@@ -41,7 +46,7 @@ public class PlayerMovement : MonoBehaviour
             Debug.Log("Collided");
             if (Keyboard.current.spaceKey.isPressed)
             {
-               // boxCollision.isTrigger == true;
+                transform.position = TeleportSpot.transform.position;
                 transform.rotation = Quaternion.Euler(0, 0, 90);
             }
         }

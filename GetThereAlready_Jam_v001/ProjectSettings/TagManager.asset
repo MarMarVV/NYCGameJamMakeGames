@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - TurningPoint
+  - TeleportSpot
   layers:
   - Default
   - TransparentFX
