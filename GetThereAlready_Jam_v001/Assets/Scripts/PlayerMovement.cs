@@ -6,6 +6,11 @@ using UnityEngine.SceneManagement;
 public class PlayerMovement : MonoBehaviour
 {
     public int PlayerHealth = 3;
+
+    public int Spd = 1;
+
+    public int JumpHeight;
+
     public BoxCollider2D boxCollision;
     public GameObject Maze;
     public GameObject TeleportSpot;
@@ -22,23 +27,23 @@ public class PlayerMovement : MonoBehaviour
         if(Menu.StartedGame == true)
         {
             //Need To redfined movement
-            transform.position = new Vector3(transform.position.x + 0.01f, transform.position.y, transform.position.z);
+            transform.position = new Vector3(transform.position.x + 0.01f*Spd, transform.position.y, transform.position.z);
 
             if (Keyboard.current.wKey.isPressed)
             {
-                transform.position = new Vector3(transform.position.x, transform.position.y + 0.01f, transform.position.z);
+                transform.position = new Vector3(transform.position.x, transform.position.y + 0.01f*Spd, transform.position.z);
             }
             if (Keyboard.current.sKey.isPressed)
             {
-                transform.position = new Vector3(transform.position.x, transform.position.y - 0.01f, transform.position.z);
+                transform.position = new Vector3(transform.position.x, transform.position.y - 0.01f*Spd, transform.position.z);
             }
             if (Keyboard.current.aKey.isPressed)
             {
-                transform.position = new Vector3(transform.position.x - 0.01f, transform.position.y, transform.position.z);
+                transform.position = new Vector3(transform.position.x - 0.01f*Spd, transform.position.y, transform.position.z);
             }
             if (Keyboard.current.dKey.isPressed)
             {
-                transform.position = new Vector3(transform.position.x + 0.01f, transform.position.y, transform.position.z);
+                transform.position = new Vector3(transform.position.x + 0.01f*Spd, transform.position.y, transform.position.z);
             }
         }
         
@@ -66,6 +71,11 @@ public class PlayerMovement : MonoBehaviour
         {
             PlayerHealth -= 1;
             Debug.Log(PlayerHealth);
+        }
+        if (collision.gameObject.CompareTag("Puddle"))
+        {
+            Spd += 1;
+            Debug.Log(Spd);
         }
     }
 }

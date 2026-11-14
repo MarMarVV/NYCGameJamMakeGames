@@ -7,6 +7,7 @@ TagManager:
   - TurningPoint
   - TeleportSpot
   - Enemy
+  - Puddle
   layers:
   - Default
   - TransparentFX
