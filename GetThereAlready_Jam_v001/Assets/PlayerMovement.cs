@@ -47,7 +47,7 @@ public class PlayerMovement : MonoBehaviour
             if (Keyboard.current.spaceKey.isPressed)
             {
                 transform.position = TeleportSpot.transform.position;
-                transform.rotation = Quaternion.Euler(0, 0, 90);
+                Maze.transform.rotation = Quaternion.Euler(0, 0, 90);
             }
         }
     }
