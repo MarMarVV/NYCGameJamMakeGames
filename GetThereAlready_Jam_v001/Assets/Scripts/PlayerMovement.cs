@@ -5,6 +5,7 @@ using UnityEngine.SceneManagement;
 
 public class PlayerMovement : MonoBehaviour
 {
+    public int PlayerHealth = 3;
     public BoxCollider2D boxCollision;
     public GameObject Maze;
     public GameObject TeleportSpot;
@@ -40,7 +41,11 @@ public class PlayerMovement : MonoBehaviour
                 transform.position = new Vector3(transform.position.x + 0.01f, transform.position.y, transform.position.z);
             }
         }
-     
+        
+        if(PlayerHealth == 0)
+        {
+          SceneManager.LoadScene("GameOver");
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -59,7 +64,8 @@ public class PlayerMovement : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Enemy"))
         {
-            SceneManager.LoadScene("GameOver");
+            PlayerHealth -= 1;
+            Debug.Log(PlayerHealth);
         }
     }
 }
