@@ -32,11 +32,11 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    private void OnTriggerEnter2D(Collider2D collision)
+    private void OnCollisionEnter2D(Collision2D collision)
     {
         if (Keyboard.current.spaceKey.isPressed)
         {
-            if (collision.CompareTag("TurningPoint"))
+            if (collision.gameObject.CompareTag("TurningPoint"))
             {
                 transform.rotation = Quaternion.Euler(0, 0, 90);
             }
