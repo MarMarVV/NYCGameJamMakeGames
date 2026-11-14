@@ -72,7 +72,7 @@ public class PlayerMovement : MonoBehaviour
             PlayerHealth -= 1;
             Debug.Log(PlayerHealth);
         }
-        if (collision.gameObject.CompareTag("RollofTape"))
+        if (collision.gameObject.CompareTag("TapeRoll"))
         {
             PlayerHealth += 1;
             Debug.Log(PlayerHealth);
@@ -92,7 +92,7 @@ public class PlayerMovement : MonoBehaviour
             Spd += 1;
             Debug.Log(Spd);
         }
-        if (collision.gameObject.CompareTag("FireHyfrant"))
+        if (collision.gameObject.CompareTag("FireHydrantt"))
         {
             Spd += 1;
             Debug.Log(Spd);

@@ -12,6 +12,9 @@ TagManager:
   - Trashcan
   - PizzaBox
   - SpeedBump
+  - TapeRoll
+  - FireHydrantt
+  - Bike
   layers:
   - Default
   - TransparentFX
