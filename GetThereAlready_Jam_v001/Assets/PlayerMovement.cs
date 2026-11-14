@@ -1,12 +1,14 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System.Collections;
 
 public class PlayerMovement : MonoBehaviour
 {
+    public BoxCollider2D boxCollision;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        boxCollision = GetComponent<BoxCollider2D>();
     }
 
     // Update is called once per frame
@@ -34,10 +36,12 @@ public class PlayerMovement : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (Keyboard.current.spaceKey.isPressed)
+        if (collision.gameObject.CompareTag("TurningPoint"))
         {
-            if (collision.gameObject.CompareTag("TurningPoint"))
+            Debug.Log("Collided");
+            if (Keyboard.current.spaceKey.isPressed)
             {
+               // boxCollision.isTrigger == true;
                 transform.rotation = Quaternion.Euler(0, 0, 90);
             }
         }
