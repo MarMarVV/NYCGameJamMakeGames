@@ -9,6 +9,8 @@ public class PlayerMovement : MonoBehaviour
     public GameObject Maze;
 
     public GameObject TeleportSpot;
+
+    public MenuScript Menu;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -18,25 +20,29 @@ public class PlayerMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        //Need To redfined movement
-        transform.position = new Vector3(transform.position.x + 0.01f, transform.position.y, transform.position.z);
-
-        if (Keyboard.current.wKey.isPressed)
+        if(Menu.StartedGame == true)
         {
-            transform.position = new Vector3(transform.position.x, transform.position.y + 0.01f, transform.position.z);
-        }
-        if (Keyboard.current.sKey.isPressed)
-        {
-            transform.position = new Vector3(transform.position.x, transform.position.y - 0.01f, transform.position.z);
-        }
-        if (Keyboard.current.aKey.isPressed)
-        {
-            transform.position = new Vector3(transform.position.x - 0.01f, transform.position.y, transform.position.z);
-        }
-        if (Keyboard.current.dKey.isPressed)
-        {
+            //Need To redfined movement
             transform.position = new Vector3(transform.position.x + 0.01f, transform.position.y, transform.position.z);
+
+            if (Keyboard.current.wKey.isPressed)
+            {
+                transform.position = new Vector3(transform.position.x, transform.position.y + 0.01f, transform.position.z);
+            }
+            if (Keyboard.current.sKey.isPressed)
+            {
+                transform.position = new Vector3(transform.position.x, transform.position.y - 0.01f, transform.position.z);
+            }
+            if (Keyboard.current.aKey.isPressed)
+            {
+                transform.position = new Vector3(transform.position.x - 0.01f, transform.position.y, transform.position.z);
+            }
+            if (Keyboard.current.dKey.isPressed)
+            {
+                transform.position = new Vector3(transform.position.x + 0.01f, transform.position.y, transform.position.z);
+            }
         }
+     
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
