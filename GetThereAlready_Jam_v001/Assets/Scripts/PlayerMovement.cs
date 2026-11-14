@@ -72,6 +72,16 @@ public class PlayerMovement : MonoBehaviour
             PlayerHealth -= 1;
             Debug.Log(PlayerHealth);
         }
+        if (collision.gameObject.CompareTag("RollofTape"))
+        {
+            PlayerHealth += 1;
+            Debug.Log(PlayerHealth);
+        }
+        if (collision.gameObject.CompareTag("Bike"))
+        {
+            PlayerHealth -= 1;
+            Debug.Log(PlayerHealth);
+        }
         if (collision.gameObject.CompareTag("Trashcan"))
         {
             PlayerHealth -= 1;
@@ -82,7 +92,17 @@ public class PlayerMovement : MonoBehaviour
             Spd += 1;
             Debug.Log(Spd);
         }
+        if (collision.gameObject.CompareTag("FireHyfrant"))
+        {
+            Spd += 1;
+            Debug.Log(Spd);
+        }
         if (collision.gameObject.CompareTag("PizzaBox"))
+        {
+            Spd -= 1;
+            Debug.Log(Spd);
+        }
+        if (collision.gameObject.CompareTag("SpeedBump"))
         {
             Spd -= 1;
             Debug.Log(Spd);
