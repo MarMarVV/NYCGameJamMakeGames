@@ -41,7 +41,6 @@ public class PlayerMovement : MonoBehaviour
         {
              movementX += 0.25f;
 
-
             if (Keyboard.current.spaceKey.isPressed)
             {
                 isJumping = true;
@@ -55,7 +54,7 @@ public class PlayerMovement : MonoBehaviour
             {
                 movementX += 0.25f;
             }
-            Vector2 movDir = new Vector3(movementX,movementY);
+            Vector2 movDir = new Vector2(movementX,movementY);
             Vector2 newPos = RigidBody2DVar.position + movDir *Spd* Time.deltaTime;
             RigidBody2DVar.MovePosition(newPos);
         }
