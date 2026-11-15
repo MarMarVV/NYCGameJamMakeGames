@@ -79,7 +79,7 @@ public class PlayerMovement : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.CompareTag("TurningPoint"))
-        {
+        {//Each turning point will disable /enable a respective scentpath
             Debug.Log("Collided");
             if (Keyboard.current.spaceKey.isPressed)
             {
