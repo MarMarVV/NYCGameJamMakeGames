@@ -33,23 +33,23 @@ public class PlayerMovement : MonoBehaviour
         if (Menu.StartedGame == true)
         {
             //Need To redfined movement
-            transform.position = new Vector3(transform.position.x + 0.01f*Spd, transform.position.y, transform.position.z);
+            transform.position = new Vector3(transform.position.x + 0.1f*Spd, transform.position.y, transform.position.z);
 
             if (Keyboard.current.wKey.isPressed)
             {
-                transform.position = new Vector3(transform.position.x, transform.position.y + 0.02f*Spd, transform.position.z);
+                transform.position = new Vector3(transform.position.x, transform.position.y + 0.2f*Spd, transform.position.z);
             }
             if (Keyboard.current.sKey.isPressed)
             {
-                transform.position = new Vector3(transform.position.x, transform.position.y - 0.01f*Spd, transform.position.z);
+                transform.position = new Vector3(transform.position.x, transform.position.y - 0.1f*Spd, transform.position.z);
             }
             if (Keyboard.current.aKey.isPressed)
             {
-                transform.position = new Vector3(transform.position.x - 0.01f*Spd, transform.position.y, transform.position.z);
+                transform.position = new Vector3(transform.position.x - 0.1f*Spd, transform.position.y, transform.position.z);
             }
             if (Keyboard.current.dKey.isPressed)
             {
-                transform.position = new Vector3(transform.position.x + 0.01f*Spd, transform.position.y, transform.position.z);
+                transform.position = new Vector3(transform.position.x + 0.1f*Spd, transform.position.y, transform.position.z);
             }
         }
         if(PlayerHealth == 1)
