@@ -12,6 +12,7 @@ public class PlayerMovement : MonoBehaviour
     public int JumpHeight;
 
     public BoxCollider2D boxCollision;
+    public Rigidbody2D RigidBody2DVar;
     public GameObject Maze;
     public GameObject TeleportSpot;
 
@@ -24,7 +25,7 @@ public class PlayerMovement : MonoBehaviour
     void Start()
     {
         boxCollision = GetComponent<BoxCollider2D>();
-      //  RigidBody2DVar = GetComponent<Rigidbody2D>();
+        RigidBody2DVar = GetComponent<Rigidbody2D>();
     }
 
     // Update is called once per frame

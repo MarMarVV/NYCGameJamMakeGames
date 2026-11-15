@@ -33,6 +33,7 @@ public class MenuScript : MonoBehaviour
             StartedGame = false;
             MenuCanvas.SetActive(true);
             GameMenu.SetActive(false);
+            Map.SetActive(false);
         }
         if(MenuClosed== true && Keyboard.current.mKey.wasPressedThisFrame){
             StartedGame = false;
