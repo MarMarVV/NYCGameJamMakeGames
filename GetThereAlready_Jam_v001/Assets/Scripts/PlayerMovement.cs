@@ -35,13 +35,9 @@ public class PlayerMovement : MonoBehaviour
             //Need To redfined movement
             transform.position = new Vector3(transform.position.x + 0.1f*Spd, transform.position.y, transform.position.z);
 
-            if (Keyboard.current.wKey.isPressed)
+            if (Keyboard.current.spaceKey.isPressed)
             {
                 transform.position = new Vector3(transform.position.x, transform.position.y + 0.2f*Spd, transform.position.z);
-            }
-            if (Keyboard.current.sKey.isPressed)
-            {
-                transform.position = new Vector3(transform.position.x, transform.position.y - 0.1f*Spd, transform.position.z);
             }
             if (Keyboard.current.aKey.isPressed)
             {
@@ -81,10 +77,15 @@ public class PlayerMovement : MonoBehaviour
         if (collision.gameObject.CompareTag("TurningPoint"))
         {//Each turning point will disable /enable a respective scentpath
             Debug.Log("Collided");
-            if (Keyboard.current.spaceKey.isPressed)
+            if (Keyboard.current.wKey.isPressed)
             {
                 transform.position = TeleportSpot.transform.position;
                 Maze.transform.rotation = Quaternion.Euler(0, 0, 90);
+            }
+               if (Keyboard.current.sKey.isPressed)
+            {
+                transform.position = TeleportSpot.transform.position;
+                Maze.transform.rotation = Quaternion.Euler(0, 0, -90);
             }
         }
     }
