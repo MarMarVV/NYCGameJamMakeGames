@@ -16,6 +16,7 @@ TagManager:
   - FireHydrantt
   - Bike
   - Wall
+  - museum
   layers:
   - Default
   - TransparentFX

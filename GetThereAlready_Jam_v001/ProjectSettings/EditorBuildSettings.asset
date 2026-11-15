@@ -11,6 +11,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/GameOver.unity
     guid: 95dc699bc8cb8fe47b2187aedcd0cf5d
+  - enabled: 1
+    path: Assets/Scenes/WinScene.unity
+    guid: 7103bfbda31fef6438ff3758c76645ab
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

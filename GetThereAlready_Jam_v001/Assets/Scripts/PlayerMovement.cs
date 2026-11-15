@@ -24,6 +24,7 @@ public class PlayerMovement : MonoBehaviour
     void Start()
     {
         boxCollision = GetComponent<BoxCollider2D>();
+      //  RigidBody2DVar = GetComponent<Rigidbody2D>();
     }
 
     // Update is called once per frame
@@ -91,6 +92,9 @@ public class PlayerMovement : MonoBehaviour
     }
     public void OnCollisionEnter2D(Collision2D collision)
     {
+        if (collision.gameObject.CompareTag("museum")){
+              SceneManager.LoadScene("WinScene");
+        }
         if (collision.gameObject.CompareTag("Wall"))
         {
             transform.position = new Vector3(transform.position.x, transform.position.y, transform.position.z);
