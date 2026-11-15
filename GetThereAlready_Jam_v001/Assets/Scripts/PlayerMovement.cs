@@ -7,9 +7,14 @@ public class PlayerMovement : MonoBehaviour
 {
     public int PlayerHealth = 3;
 
-    public int Spd = 1;
+    public float Spd = 0.25f;
 
     public int JumpHeight;
+
+    public float movementX;
+    public float movementY;
+
+    public bool isJumping= false;
 
     public BoxCollider2D boxCollision;
     public Rigidbody2D RigidBody2DVar;
@@ -34,21 +39,29 @@ public class PlayerMovement : MonoBehaviour
         transform.rotation = Quaternion.Euler(0, 0, 0);
         if (Menu.StartedGame == true)
         {
-            //Need To redfined movement
-            transform.position = new Vector3(transform.position.x + 0.1f*Spd, transform.position.y, transform.position.z);
+             movementX += 0.25f;
+
 
             if (Keyboard.current.spaceKey.isPressed)
             {
-                transform.position = new Vector3(transform.position.x, transform.position.y + 0.2f*Spd, transform.position.z);
+                isJumping = true;
+                movementY += 0.25f;
             }
             if (Keyboard.current.aKey.isPressed)
             {
-                transform.position = new Vector3(transform.position.x - 0.1f*Spd, transform.position.y, transform.position.z);
+                movementX -= 0.25f;
             }
             if (Keyboard.current.dKey.isPressed)
             {
-                transform.position = new Vector3(transform.position.x + 0.1f*Spd, transform.position.y, transform.position.z);
+                movementX += 0.25f;
             }
+            Vector2 movDir = new Vector3(movementX,movementY);
+            Vector2 newPos = RigidBody2DVar.position + movDir *Spd* Time.deltaTime;
+            RigidBody2DVar.MovePosition(newPos);
+        }
+        if (isJumping == true){
+            RigidBody2DVar.AddForce(Vector2.up*Spd,ForceMode2D.Impulse);
+            isJumping = false;
         }
         if(PlayerHealth == 1)
         {
@@ -122,27 +135,27 @@ public class PlayerMovement : MonoBehaviour
         }
         if (collision.gameObject.CompareTag("Puddle"))
         {
-            Spd += 1;
+            Spd += 0.25f;
             Debug.Log(Spd);
         }
         if (collision.gameObject.CompareTag("FireHydrantt"))
         {
-            Spd += 1;
+            Spd += 0.25f;
             Debug.Log(Spd);
         }
         if (collision.gameObject.CompareTag("PizzaBox"))
         {
-            Spd -= 1;
+            Spd -= 0.25f;
             Debug.Log(Spd);
         }
         if (collision.gameObject.CompareTag("SpeedBump"))
         {
-            Spd -= 1;
+            Spd -= 0.25f;
             Debug.Log(Spd);
         }
         if (collision.gameObject.CompareTag("Pothole"))
         {
-            Spd -= 1;
+            Spd -= 0.25f;
             Debug.Log(Spd);
         }
     }

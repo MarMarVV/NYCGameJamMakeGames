@@ -4439,6 +4439,9 @@ MonoBehaviour:
   PlayerHealth: 3
   Spd: 1
   JumpHeight: 0
+  movementX: 0
+  movementY: 0
+  isJumping: 0
   boxCollision: {fileID: 0}
   RigidBody2DVar: {fileID: 0}
   Maze: {fileID: 1477623397}
