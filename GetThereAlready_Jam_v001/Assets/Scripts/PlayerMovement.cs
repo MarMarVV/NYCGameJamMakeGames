@@ -39,20 +39,20 @@ public class PlayerMovement : MonoBehaviour
         transform.rotation = Quaternion.Euler(0, 0, 0);
         if (Menu.StartedGame == true)
         {
-             movementX += 0.25f;
+             movementX += 0.025f;
 
             if (Keyboard.current.spaceKey.isPressed)
             {
                 isJumping = true;
-                movementY += 0.25f;
+                movementY += 0.025f;
             }
             if (Keyboard.current.aKey.isPressed)
             {
-                movementX -= 0.25f;
+                movementX -= 0.025f;
             }
             if (Keyboard.current.dKey.isPressed)
             {
-                movementX += 0.25f;
+                movementX += 0.025f;
             }
             Vector2 movDir = new Vector2(movementX,movementY);
             Vector2 newPos = RigidBody2DVar.position + movDir *Spd* Time.deltaTime;

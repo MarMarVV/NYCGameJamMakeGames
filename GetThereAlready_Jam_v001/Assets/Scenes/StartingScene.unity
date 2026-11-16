@@ -5953,7 +5953,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -5967,7 +5967,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 10, y: 6}
+  m_Size: {x: 14.34, y: 7.7}
   m_EdgeRadius: 0
 --- !u!50 &1576545549
 Rigidbody2D:
@@ -5994,7 +5994,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 1
+  m_CollisionDetection: 0
   m_Constraints: 0
 --- !u!1001 &1581825759
 PrefabInstance:
@@ -8866,6 +8866,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5606607581825421967, guid: 48a1605721aa0e8408d872dfc88f08b9, type: 3}
       propertyPath: m_Size.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496919968143499973, guid: 48a1605721aa0e8408d872dfc88f08b9, type: 3}
+      propertyPath: m_SleepingMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496919968143499973, guid: 48a1605721aa0e8408d872dfc88f08b9, type: 3}
+      propertyPath: m_CollisionDetection
       value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
