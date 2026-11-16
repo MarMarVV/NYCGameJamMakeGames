@@ -9,7 +9,7 @@ public class PlayerMovement : MonoBehaviour
 
     public float Spd = 0.25f;
 
-    public int JumpHeight;
+    public float JumpHeight = 4.0f;
 
     public float movementX;
     public float movementY;
@@ -39,28 +39,22 @@ public class PlayerMovement : MonoBehaviour
         transform.rotation = Quaternion.Euler(0, 0, 0);
         if (Menu.StartedGame == true)
         {
-             movementX += 0.025f;
 
-            if (Keyboard.current.spaceKey.isPressed)
+            if (Keyboard.current.spaceKey.isPressed && isJumping == false)
             {
+                RigidBody2DVar.linearVelocity = new Vector2(RigidBody2DVar.linearVelocity.x, JumpHeight);
+                Debug.Log(RigidBody2DVar.linearVelocity);
                 isJumping = true;
-                movementY += 0.025f;
             }
-            if (Keyboard.current.aKey.isPressed)
+            if (Keyboard.current.aKey.isPressed && movementX > 0.0f)
             {
-                movementX -= 0.025f;
+                movementX -= 0.2f;
             }
-            if (Keyboard.current.dKey.isPressed)
+            if (Keyboard.current.dKey.isPressed && movementX < Spd)
             {
-                movementX += 0.025f;
+                movementX += 0.2f;
             }
-            Vector2 movDir = new Vector2(movementX,movementY);
-            Vector2 newPos = RigidBody2DVar.position + movDir *Spd* Time.deltaTime;
-            RigidBody2DVar.MovePosition(newPos);
-        }
-        if (isJumping == true){
-            RigidBody2DVar.AddForce(Vector2.up*Spd,ForceMode2D.Impulse);
-            isJumping = false;
+            RigidBody2DVar.linearVelocity = new Vector2(movementX+0.1f, RigidBody2DVar.linearVelocity.y);
         }
         if(PlayerHealth == 1)
         {
@@ -102,21 +96,6 @@ public class PlayerMovement : MonoBehaviour
                 Maze.transform.rotation = Quaternion.Euler(0, 0, -90);
             }
         }
-    }
-    public void OnCollisionEnter2D(Collision2D collision)
-    {
-        if (collision.gameObject.CompareTag("museum")){
-              SceneManager.LoadScene("WinScene");
-        }
-        if (collision.gameObject.CompareTag("Wall"))
-        {
-            transform.position = new Vector3(transform.position.x, transform.position.y, transform.position.z);
-        }
-            if (collision.gameObject.CompareTag("Enemy"))
-        {
-            PlayerHealth -= 1;
-            Debug.Log(PlayerHealth);
-        }
         if (collision.gameObject.CompareTag("TapeRoll"))
         {
             PlayerHealth += 1;
@@ -156,6 +135,21 @@ public class PlayerMovement : MonoBehaviour
         {
             Spd -= 0.25f;
             Debug.Log(Spd);
+        }
+    }
+    public void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("museum")){
+              SceneManager.LoadScene("WinScene");
+        }
+        if (collision.gameObject.CompareTag("Wall"))
+        {
+            isJumping = false;
+        }
+        if (collision.gameObject.CompareTag("Enemy"))
+        {
+            PlayerHealth -= 1;
+            Debug.Log(PlayerHealth);
         }
     }
 }
