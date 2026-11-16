@@ -96,21 +96,6 @@ public class PlayerMovement : MonoBehaviour
                 Maze.transform.rotation = Quaternion.Euler(0, 0, -90);
             }
         }
-    }
-    public void OnCollisionEnter2D(Collision2D collision)
-    {
-        if (collision.gameObject.CompareTag("museum")){
-              SceneManager.LoadScene("WinScene");
-        }
-        if (collision.gameObject.CompareTag("Wall"))
-        {
-            isJumping = false;
-        }
-            if (collision.gameObject.CompareTag("Enemy"))
-        {
-            PlayerHealth -= 1;
-            Debug.Log(PlayerHealth);
-        }
         if (collision.gameObject.CompareTag("TapeRoll"))
         {
             PlayerHealth += 1;
@@ -150,6 +135,21 @@ public class PlayerMovement : MonoBehaviour
         {
             Spd -= 0.25f;
             Debug.Log(Spd);
+        }
+    }
+    public void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("museum")){
+              SceneManager.LoadScene("WinScene");
+        }
+        if (collision.gameObject.CompareTag("Wall"))
+        {
+            isJumping = false;
+        }
+        if (collision.gameObject.CompareTag("Enemy"))
+        {
+            PlayerHealth -= 1;
+            Debug.Log(PlayerHealth);
         }
     }
 }
