@@ -5871,7 +5871,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1636318925241012259, guid: ad94e3ae28172da4f9496fe9b6aa2c65, type: 3}
+  m_Sprite: {fileID: -3547240507765451921, guid: 33b85df7656ce144a9ad9b86f0344abe, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5910,8 +5910,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   PlayerHealth: 3
-  Spd: 1
-  JumpHeight: 0
+  Spd: 6.4
+  JumpHeight: 8
   movementX: 0
   movementY: 0
   isJumping: 0
@@ -5961,13 +5961,13 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 12.320001, y: 6.0105186}
+    oldSize: {x: 9.58, y: 16.35141}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 10, y: 6}
+  m_Size: {x: 10, y: 10}
   m_EdgeRadius: 0
 --- !u!50 &1576545549
 Rigidbody2D:
