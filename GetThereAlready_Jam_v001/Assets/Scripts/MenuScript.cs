@@ -12,6 +12,7 @@ public class MenuScript : MonoBehaviour
     public GameObject GameMenu;
 
     public GameObject Map;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -46,5 +47,13 @@ public class MenuScript : MonoBehaviour
         //    GameMenu.SetActive(true);
         ///    MapOpen = false;
        // }
+    }
+
+    void OnPlayButtonPressed()
+    {
+        StartedGame = true;
+        MenuCanvas.SetActive(false);
+        GameMenu.SetActive(true);
+        MenuClosed = true;
     }
 }
